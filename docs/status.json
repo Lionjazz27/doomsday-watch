@@ -1,6 +1,6 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-06T04:59:47.660199+05:30",
+ "checked_at": "2026-12-06T09:45:01.929431+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [
@@ -95,13 +95,7 @@
    "day": "Thu 17 Dec",
    "time": "11:20 PM",
    "format": "",
-   "open": [
-    {
-     "name": "ELITE",
-     "price": "260.98",
-     "label": "Almost full"
-    }
-   ],
+   "open": [],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217"
   },
   {
@@ -121,7 +115,13 @@
    "day": "Thu 17 Dec",
    "time": "11:20 PM",
    "format": "",
-   "open": [],
+   "open": [
+    {
+     "name": "BUDGET",
+     "price": "121.74",
+     "label": "Almost full"
+    }
+   ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217"
   },
   {
@@ -217,7 +217,13 @@
    "day": "Fri 18 Dec",
    "time": "07:55 PM",
    "format": "",
-   "open": [],
+   "open": [
+    {
+     "name": "BUDGET",
+     "price": "121.74",
+     "label": "Almost full"
+    }
+   ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261218"
   },
   {
