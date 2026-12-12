@@ -1,6 +1,6 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-11T13:20:05.133068+05:30",
+ "checked_at": "2026-12-12T06:22:52.276025+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [
@@ -264,13 +264,7 @@
    "day": "Sat 19 Dec",
    "time": "11:15 PM",
    "format": "",
-   "open": [
-    {
-     "name": "BUDGET",
-     "price": "111.74",
-     "label": "Almost full"
-    }
-   ],
+   "open": [],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
   },
   {
@@ -320,13 +314,7 @@
    "day": "Sat 19 Dec",
    "time": "07:55 PM",
    "format": "",
-   "open": [
-    {
-     "name": "BUDGET",
-     "price": "121.74",
-     "label": "Almost full"
-    }
-   ],
+   "open": [],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
   },
   {
@@ -336,13 +324,7 @@
    "day": "Sat 19 Dec",
    "time": "11:20 PM",
    "format": "",
-   "open": [
-    {
-     "name": "BUDGET",
-     "price": "121.74",
-     "label": "Almost full"
-    }
-   ],
+   "open": [],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
   },
   {
@@ -440,9 +422,9 @@
    "format": "",
    "open": [
     {
-     "name": "BUDGET",
-     "price": "121.74",
-     "label": "Almost full"
+     "name": "PREMIUM",
+     "price": "260.00",
+     "label": "Filling fast"
     }
    ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261220"
@@ -455,6 +437,16 @@
    "time": "11:20 PM",
    "format": "",
    "open": [
+    {
+     "name": "PREMIUM",
+     "price": "260.00",
+     "label": "Almost full"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "250.00",
+     "label": "Almost full"
+    },
     {
      "name": "BUDGET",
      "price": "121.74",
