@@ -1,7 +1,12 @@
 {
   "alerted": {
-    "PVSR|29892|20261218": true,
-    "PVSR|29893|20261218": true
+    "PVSR|29899|20261219": true,
+    "PCAN|48544|20261219": true,
+    "PVSR|29904|20261220": true,
+    "PVSR|29905|20261220": true,
+    "PVPZ|41310|20261220": true,
+    "PVES|36568|20261220": true,
+    "PVSR|29885|20261217": true
   },
   "fails": 0,
   "warned": false
