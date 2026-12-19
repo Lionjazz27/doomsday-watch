@@ -1,6 +1,6 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-19T19:08:30.541638+05:30",
+ "checked_at": "2026-12-19T23:24:36.419623+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [],
@@ -38,22 +38,6 @@
    "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
    "date": "20261219",
    "day": "Sat 19 Dec",
-   "time": "07:50 PM",
-   "format": "",
-   "open": [
-    {
-     "name": "BUDGET",
-     "price": "111.74",
-     "label": "Filling fast"
-    }
-   ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
-  },
-  {
-   "theatre": "Escape (Express Avenue)",
-   "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-   "date": "20261219",
-   "day": "Sat 19 Dec",
    "time": "11:15 PM",
    "format": "",
    "open": [
@@ -65,19 +49,9 @@
     {
      "name": "BUDGET",
      "price": "111.74",
-     "label": "Available"
+     "label": "Filling fast"
     }
    ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
-  },
-  {
-   "theatre": "Palazzo",
-   "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-   "date": "20261219",
-   "day": "Sat 19 Dec",
-   "time": "08:30 PM",
-   "format": "",
-   "open": [],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
   },
   {
@@ -106,27 +80,6 @@
    "venue": "INOX: LUXE Phoenix Market City, Velachery",
    "date": "20261219",
    "day": "Sat 19 Dec",
-   "time": "07:55 PM",
-   "format": "",
-   "open": [
-    {
-     "name": "ELITE",
-     "price": "260.98",
-     "label": "Almost full"
-    },
-    {
-     "name": "BUDGET",
-     "price": "111.74",
-     "label": "Almost full"
-    }
-   ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
-  },
-  {
-   "theatre": "Phoenix Velachery",
-   "venue": "INOX: LUXE Phoenix Market City, Velachery",
-   "date": "20261219",
-   "day": "Sat 19 Dec",
    "time": "11:20 PM",
    "format": "",
    "open": [
@@ -148,49 +101,17 @@
    "venue": "PVR: Sathyam, Royapettah",
    "date": "20261219",
    "day": "Sat 19 Dec",
-   "time": "07:55 PM",
-   "format": "",
-   "open": [
-    {
-     "name": "ECONOMY",
-     "price": "250.00",
-     "label": "Almost full"
-    },
-    {
-     "name": "BUDGET",
-     "price": "121.74",
-     "label": "Almost full"
-    }
-   ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
-  },
-  {
-   "theatre": "Sathyam",
-   "venue": "PVR: Sathyam, Royapettah",
-   "date": "20261219",
-   "day": "Sat 19 Dec",
    "time": "11:20 PM",
    "format": "",
    "open": [
     {
-     "name": "BUDGET",
-     "price": "121.74",
-     "label": "Almost full"
-    }
-   ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
-  },
-  {
-   "theatre": "VR Mall",
-   "venue": "PVR: VR Chennai, Anna Nagar",
-   "date": "20261219",
-   "day": "Sat 19 Dec",
-   "time": "08:05 PM",
-   "format": "PXL",
-   "open": [
-    {
-     "name": "PRIME",
+     "name": "ELITE",
      "price": "270.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "121.74",
      "label": "Almost full"
     }
    ],
@@ -203,7 +124,13 @@
    "day": "Sat 19 Dec",
    "time": "11:35 PM",
    "format": "PXL",
-   "open": [],
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Almost full"
+    }
+   ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261219"
   }
  ]
