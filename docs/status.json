@@ -1,6 +1,6 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-20T05:06:32.345656+05:30",
+ "checked_at": "2026-12-20T07:50:56.444439+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [
@@ -431,7 +431,7 @@
     {
      "name": "ELITE",
      "price": "270.98",
-     "label": "Available"
+     "label": "Filling fast"
     },
     {
      "name": "PREMIUM",
