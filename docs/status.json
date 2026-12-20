@@ -1,6 +1,6 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-20T07:50:56.444439+05:30",
+ "checked_at": "2026-12-20T13:57:52.373403+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [
@@ -134,6 +134,11 @@
      "name": "ELITE",
      "price": "260.98",
      "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Almost full"
     }
    ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261220"
@@ -149,12 +154,12 @@
     {
      "name": "ELITE",
      "price": "260.98",
-     "label": "Filling fast"
+     "label": "Almost full"
     },
     {
      "name": "BUDGET",
      "price": "111.74",
-     "label": "Almost full"
+     "label": "Filling fast"
     }
    ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261220"
@@ -168,18 +173,8 @@
    "format": "",
    "open": [
     {
-     "name": "ELITE",
-     "price": "270.98",
-     "label": "Almost full"
-    },
-    {
      "name": "PREMIUM",
      "price": "260.00",
-     "label": "Almost full"
-    },
-    {
-     "name": "ECONOMY",
-     "price": "250.00",
      "label": "Almost full"
     },
     {
@@ -661,7 +656,7 @@
     {
      "name": "ELITE",
      "price": "270.98",
-     "label": "Available"
+     "label": "Filling fast"
     },
     {
      "name": "PREMIUM",
@@ -776,7 +771,7 @@
     {
      "name": "ELITE",
      "price": "260.98",
-     "label": "Filling fast"
+     "label": "Almost full"
     },
     {
      "name": "BUDGET",
@@ -891,7 +886,7 @@
     {
      "name": "ELITE",
      "price": "270.98",
-     "label": "Available"
+     "label": "Filling fast"
     },
     {
      "name": "PREMIUM",
