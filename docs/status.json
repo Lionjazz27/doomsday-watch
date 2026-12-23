@@ -1,10 +1,14 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-23T04:28:07.979940+05:30",
+ "checked_at": "2026-12-23T08:41:04.240561+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [
-  "20261225"
+  "20261223",
+  "20261224",
+  "20261225",
+  "20261226",
+  "20261227"
  ],
  "dates": [
   "20261217",
@@ -168,7 +172,23 @@
    "day": "Wed 23 Dec",
    "time": "07:00 PM",
    "format": "",
-   "open": [],
+   "open": [
+    {
+     "name": "PREMIUM",
+     "price": "260.00",
+     "label": "Almost full"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "250.00",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
   },
   {
@@ -178,7 +198,28 @@
    "day": "Wed 23 Dec",
    "time": "10:30 PM",
    "format": "",
-   "open": [],
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "270.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "260.00",
+     "label": "Available"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "250.00",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
   },
   {
