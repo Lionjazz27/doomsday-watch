@@ -1,9 +1,12 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-23T22:36:06.095911+05:30",
+ "checked_at": "2026-12-24T03:24:52.365374+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [
+  "20261224",
+  "20261225",
+  "20261226",
   "20261227"
  ],
  "dates": [
@@ -38,9 +41,30 @@
   {
    "theatre": "Escape (Express Avenue)",
    "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
-   "date": "20261223",
-   "day": "Wed 23 Dec",
-   "time": "11:15 PM",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "07:40 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Almost full"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
+  },
+  {
+   "theatre": "Escape (Express Avenue)",
+   "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "11:10 PM",
    "format": "",
    "open": [
     {
@@ -51,17 +75,38 @@
     {
      "name": "BUDGET",
      "price": "111.74",
-     "label": "Available"
+     "label": "Almost full"
     }
    ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
   },
   {
    "theatre": "Palazzo",
    "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
-   "date": "20261223",
-   "day": "Wed 23 Dec",
-   "time": "11:55 PM",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "07:10 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
+  },
+  {
+   "theatre": "Palazzo",
+   "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "10:35 PM",
    "format": "",
    "open": [
     {
@@ -75,66 +120,97 @@
      "label": "Available"
     }
    ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
   },
   {
    "theatre": "Phoenix Velachery",
    "venue": "INOX: LUXE Phoenix Market City, Velachery",
-   "date": "20261223",
-   "day": "Wed 23 Dec",
-   "time": "11:20 PM",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "10:00 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
+  },
+  {
+   "theatre": "Sathyam",
+   "venue": "PVR: Sathyam, Royapettah",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "07:00 PM",
    "format": "",
    "open": [
     {
      "name": "ELITE",
      "price": "260.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "250.00",
      "label": "Filling fast"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
     },
     {
      "name": "BUDGET",
      "price": "111.74",
-     "label": "Filling fast"
+     "label": "Available"
     }
    ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
   },
   {
    "theatre": "Sathyam",
    "venue": "PVR: Sathyam, Royapettah",
-   "date": "20261223",
-   "day": "Wed 23 Dec",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
    "time": "10:30 PM",
    "format": "",
    "open": [
     {
      "name": "ELITE",
-     "price": "270.98",
-     "label": "Almost full"
-    },
-    {
-     "name": "PREMIUM",
-     "price": "260.00",
+     "price": "260.98",
      "label": "Filling fast"
     },
     {
-     "name": "ECONOMY",
+     "name": "PREMIUM",
      "price": "250.00",
      "label": "Available"
     },
     {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
+    },
+    {
      "name": "BUDGET",
-     "price": "121.74",
+     "price": "111.74",
      "label": "Available"
     }
    ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
   },
   {
    "theatre": "VR Mall",
    "venue": "PVR: VR Chennai, Anna Nagar",
-   "date": "20261223",
-   "day": "Wed 23 Dec",
-   "time": "10:55 PM",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "07:15 PM",
    "format": "PXL",
    "open": [
     {
@@ -148,7 +224,488 @@
      "label": "Available"
     }
    ],
-   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261223"
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
+  },
+  {
+   "theatre": "VR Mall",
+   "venue": "PVR: VR Chennai, Anna Nagar",
+   "date": "20261224",
+   "day": "Thu 24 Dec",
+   "time": "10:40 PM",
+   "format": "PXL",
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "CLASSIC",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261224"
+  },
+  {
+   "theatre": "Escape (Express Avenue)",
+   "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "07:40 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Almost full"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Escape (Express Avenue)",
+   "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "11:10 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Almost full"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Palazzo",
+   "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "07:10 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Palazzo",
+   "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "10:35 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Phoenix Velachery",
+   "venue": "INOX: LUXE Phoenix Market City, Velachery",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "07:15 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Phoenix Velachery",
+   "venue": "INOX: LUXE Phoenix Market City, Velachery",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "10:40 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Sathyam",
+   "venue": "PVR: Sathyam, Royapettah",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "07:25 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "250.00",
+     "label": "Available"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Sathyam",
+   "venue": "PVR: Sathyam, Royapettah",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "10:55 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "250.00",
+     "label": "Available"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "VR Mall",
+   "venue": "PVR: VR Chennai, Anna Nagar",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "07:35 PM",
+   "format": "PXL",
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "CLASSIC",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "VR Mall",
+   "venue": "PVR: VR Chennai, Anna Nagar",
+   "date": "20261225",
+   "day": "Fri 25 Dec",
+   "time": "11:00 PM",
+   "format": "PXL",
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "CLASSIC",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261225"
+  },
+  {
+   "theatre": "Escape (Express Avenue)",
+   "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "07:40 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Almost full"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Escape (Express Avenue)",
+   "venue": "HDFC Millennia PVR: Escape-Express Avenue Mall",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "11:10 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Almost full"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Palazzo",
+   "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "07:10 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Palazzo",
+   "venue": "PVR: Palazzo, The Nexus Vijaya Mall",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "10:35 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Phoenix Velachery",
+   "venue": "INOX: LUXE Phoenix Market City, Velachery",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "07:15 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Phoenix Velachery",
+   "venue": "INOX: LUXE Phoenix Market City, Velachery",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "10:40 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Sathyam",
+   "venue": "PVR: Sathyam, Royapettah",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "07:25 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "250.00",
+     "label": "Available"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "Sathyam",
+   "venue": "PVR: Sathyam, Royapettah",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "10:55 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "250.00",
+     "label": "Available"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "VR Mall",
+   "venue": "PVR: VR Chennai, Anna Nagar",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "07:35 PM",
+   "format": "PXL",
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "CLASSIC",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
+  },
+  {
+   "theatre": "VR Mall",
+   "venue": "PVR: VR Chennai, Anna Nagar",
+   "date": "20261226",
+   "day": "Sat 26 Dec",
+   "time": "11:00 PM",
+   "format": "PXL",
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "CLASSIC",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261226"
   },
   {
    "theatre": "Escape (Express Avenue)",
@@ -245,7 +802,7 @@
     {
      "name": "ELITE",
      "price": "250.98",
-     "label": "Available"
+     "label": "Filling fast"
     },
     {
      "name": "BUDGET",
