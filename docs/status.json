@@ -1,11 +1,9 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-27T03:43:42.087021+05:30",
+ "checked_at": "2026-12-27T07:03:22.578543+05:30",
  "reachable": true,
  "consecutive_failures": 0,
- "dates_on_sale": [
-  "20261227"
- ],
+ "dates_on_sale": [],
  "dates": [
   "20261217",
   "20261218",
