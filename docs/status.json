@@ -1,9 +1,11 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-27T07:03:22.578543+05:30",
+ "checked_at": "2026-12-27T13:14:02.538164+05:30",
  "reachable": true,
  "consecutive_failures": 0,
- "dates_on_sale": [],
+ "dates_on_sale": [
+  "20261227"
+ ],
  "dates": [
   "20261217",
   "20261218",
@@ -49,7 +51,7 @@
     {
      "name": "BUDGET",
      "price": "111.74",
-     "label": "Almost full"
+     "label": "Available"
     }
    ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261227"
@@ -70,7 +72,7 @@
     {
      "name": "BUDGET",
      "price": "111.74",
-     "label": "Almost full"
+     "label": "Available"
     }
    ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261227"
