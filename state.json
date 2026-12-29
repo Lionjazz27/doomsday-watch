@@ -1,13 +1,13 @@
 {
   "alerted": {
-    "PVPZ|43068|20261229": true,
-    "PVPZ|43069|20261229": true,
-    "PCAN|50536|20261229": true,
-    "PCAN|50537|20261229": true,
-    "INPR|71591|20261229": true,
-    "INPR|71592|20261229": true,
-    "PVSR|31046|20261229": true,
-    "PVES|38173|20261229": true
+    "PVPZ|43072|20261230": true,
+    "PVPZ|43073|20261230": true,
+    "PCAN|50541|20261230": true,
+    "PCAN|50542|20261230": true,
+    "INPR|71756|20261230": true,
+    "INPR|71757|20261230": true,
+    "PVSR|31051|20261230": true,
+    "PVES|38177|20261230": true
   },
   "fails": 0,
   "warned": false
