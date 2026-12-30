@@ -1,6 +1,6 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2026-12-30T05:55:38.745073+05:30",
+ "checked_at": "2026-12-30T12:28:49.781526+05:30",
  "reachable": true,
  "consecutive_failures": 0,
  "dates_on_sale": [],
@@ -44,7 +44,7 @@
     {
      "name": "ELITE",
      "price": "260.98",
-     "label": "Available"
+     "label": "Filling fast"
     },
     {
      "name": "BUDGET",
@@ -65,7 +65,7 @@
     {
      "name": "ELITE",
      "price": "260.98",
-     "label": "Available"
+     "label": "Filling fast"
     },
     {
      "name": "BUDGET",
@@ -145,7 +145,28 @@
    "day": "Wed 30 Dec",
    "time": "07:50 PM",
    "format": "",
-   "open": [],
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "260.98",
+     "label": "Available"
+    },
+    {
+     "name": "PREMIUM",
+     "price": "250.00",
+     "label": "Available"
+    },
+    {
+     "name": "ECONOMY",
+     "price": "240.00",
+     "label": "Available"
+    },
+    {
+     "name": "BUDGET",
+     "price": "111.74",
+     "label": "Available"
+    }
+   ],
    "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261230"
   },
   {
@@ -159,7 +180,7 @@
     {
      "name": "PRIME",
      "price": "270.98",
-     "label": "Filling fast"
+     "label": "Almost full"
     },
     {
      "name": "CLASSIC",
