@@ -1,8 +1,8 @@
 {
  "movie": "Avengers: Doomsday",
- "checked_at": "2027-01-01T03:47:10.467387+05:30",
- "reachable": false,
- "consecutive_failures": 3,
+ "checked_at": "2027-01-01T08:22:36.359851+05:30",
+ "reachable": true,
+ "consecutive_failures": 0,
  "dates_on_sale": [],
  "dates": [
   "20261217",
@@ -32,5 +32,69 @@
   "Escape (Express Avenue)",
   "VR Mall"
  ],
- "shows": []
+ "shows": [
+  {
+   "theatre": "Phoenix Velachery",
+   "venue": "INOX: LUXE Phoenix Market City, Velachery",
+   "date": "20270101",
+   "day": "Fri 01 Jan",
+   "time": "07:40 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Almost full"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20270101"
+  },
+  {
+   "theatre": "Phoenix Velachery",
+   "venue": "INOX: LUXE Phoenix Market City, Velachery",
+   "date": "20270101",
+   "day": "Fri 01 Jan",
+   "time": "11:05 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "ELITE",
+     "price": "250.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "BUDGET",
+     "price": "101.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20270101"
+  },
+  {
+   "theatre": "VR Mall",
+   "venue": "PVR: VR Chennai, Anna Nagar",
+   "date": "20270101",
+   "day": "Fri 01 Jan",
+   "time": "07:15 PM",
+   "format": "",
+   "open": [
+    {
+     "name": "PRIME",
+     "price": "270.98",
+     "label": "Filling fast"
+    },
+    {
+     "name": "CLASSIC",
+     "price": "121.74",
+     "label": "Available"
+    }
+   ],
+   "url": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20270101"
+  }
+ ]
 }
