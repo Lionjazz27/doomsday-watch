@@ -1,8 +1,8 @@
 {
   "alerted": {
-    "INPR|71826|20270101": true,
-    "INPR|71827|20270101": true,
-    "PCAN|50689|20270101": true
+    "INPR|71879|20270102": true,
+    "INPR|71880|20270102": true,
+    "PCAN|50767|20270102": true
   },
   "fails": 0,
   "warned": false
